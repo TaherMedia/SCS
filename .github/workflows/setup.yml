@@ -6,7 +6,7 @@ on:
       session_minutes:
         description: "Session duration in minutes (maximum 355)"
         required: false
-        default: "355"
+        default: "350"
         type: string
 
 permissions:
@@ -21,7 +21,7 @@ concurrency:
 jobs:
   secure-rdp:
     runs-on: windows-latest
-    timeout-minutes: 359 # was 360; the bot runner is told the same number (SNOWCELL_JOB_TIMEOUT_MINUTES)
+    timeout-minutes: 355 # was 360; the bot runner is told the same number (SNOWCELL_JOB_TIMEOUT_MINUTES)
 
     outputs:
       # Read by the "restart" job below. The recovery step (when it had to act) has the final say.
