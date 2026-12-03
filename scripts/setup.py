@@ -60,7 +60,7 @@ BOT_NAMES: Tuple[str, ...] = (
     "SnowCellbot",
 )
 PIP_REQUIREMENTS: List[str] = [
-    "Telethon==1.44.0",
+    "Telethon==1.46.0",
     "pytz",
     "phonenumbers",
     "aiofiles",
